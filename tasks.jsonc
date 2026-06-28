@@ -1,9 +1,1 @@
-[
-  {
-    "allow_concurrent_runs": true,
-    "command": "zed \"$(tv files)\"",
-    "hide": "always",
-    "label": "Television File Finder",
-    "use_new_terminal": true
-  }
-]
+[]

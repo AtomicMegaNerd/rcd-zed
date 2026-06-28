@@ -1,77 +1,64 @@
 [
-  {
-    "bindings": {
-      "\\ f f": [
-        "task::Spawn",
-        {
-          "reveal_target": "center",
-          "task_name": "Television File Finder"
-        }
-      ]
-    }
-  },
-  {
-    "bindings": {
-      "down": null,
-      "left": null,
-      "right": null,
-      "up": null
-    },
-    "context": "Editor"
-  },
-  {
-    "bindings": {
-      ";": "command_palette::Toggle"
-    },
-    "context": "Editor && vim_mode != insert"
-  },
-  {
-    "bindings": {
-      "\\ c a": "editor::ToggleCodeActions",
-      "\\ f b": "tab_switcher::Toggle",
-      "\\ f c": "command_palette::Toggle",
-      "\\ f d": "diagnostics::Deploy",
-      "\\ f l": "pane::DeploySearch",
-      "\\ f r": "editor::FindAllReferences",
-      "\\ f s": "outline::Toggle",
-      "\\ f w": "project_symbols::Toggle",
-      "\\ g P": "git::Push",
-      "\\ g a": "git::Add",
-      "\\ g c": "git::Commit",
-      "\\ g p": "git::Pull",
-      "\\ g s": "git::StageFile",
-      "\\ n g": "git::Diff",
-      "\\ r n": "editor::Rename",
-      "\\ t d": "editor::ToggleDiagnostics",
-      "g l": "editor::GoToDeclaration",
-      "g t": "editor::GoToTypeDefinition",
-      "\\ f f": "file_finder::Toggle"
-    },
-    "context": "Editor && vim_mode == normal"
-  },
-  {
-    "bindings": {
-      "\\ a p": "agent::Toggle",
-      "\\ f D": "diagnostics::Deploy",
-      "\\ f b": "tab_switcher::Toggle",
-      "\\ f c": "command_palette::Toggle",
-      "\\ f d": "diagnostics::DeployCurrentFile",
-      "\\ f l": "pane::DeploySearch",
-      "\\ f w": "project_symbols::Toggle",
-      "\\ g P": "git::Push",
-      "\\ g S": "git::StageAll",
-      "\\ g a": "git::Add",
-      "\\ g c": "git::Commit",
-      "\\ g p": "git::Pull",
-      "\\ g s": "git::ToggleStaged",
-      "\\ n g": "git::Diff"
-    },
-    "context": "Workspace"
-  },
-  {
-    "bindings": {
-      ";": "command_palette::Toggle"
-    },
-    "context": "Workspace && !Editor"
-  }
+	{
+		"bindings": {
+			"down": null,
+			"left": null,
+			"right": null,
+			"up": null
+		},
+		"context": "Editor"
+	},
+	{
+		"bindings": {
+			";": "command_palette::Toggle"
+		},
+		"context": "Editor && vim_mode != insert"
+	},
+	{
+		"bindings": {
+			"\\ c a": "editor::ToggleCodeActions",
+			"\\ f d": "diagnostics::DeployCurrentFile",
+			"\\ f r": "editor::FindAllReferences",
+			"\\ f s": "outline::Toggle",
+			"\\ g s": "git::StageFile",
+			"\\ r n": "editor::Rename",
+			"\\ t d": "editor::ToggleDiagnostics",
+			"\\ u": "editor::Undo",
+			"\\ U": "editor::Undo",
+			"\\ r": "editor::Redo",
+			"g i": "editor::GoToImplementation",
+			"g l": "editor::GoToDeclaration",
+			"g r": "editor::FindAllReferences",
+			"g t": "editor::GoToTypeDefinition",
+			"u": null,
+			"U": null,
+			"ctrl-r": null
+		},
+		"context": "Editor && vim_mode == normal"
+	},
+	{
+		"bindings": {
+			"\\ a p": "agent::Toggle",
+			"\\ f b": "tab_switcher::Toggle",
+			"\\ f c": "command_palette::Toggle",
+			"\\ f D": "diagnostics::Deploy",
+			"\\ f f": "file_finder::Toggle",
+			"\\ f l": "pane::DeploySearch",
+			"\\ f w": "project_symbols::Toggle",
+			"\\ g P": "git::Push",
+			"\\ g S": "git::StageAll",
+			"\\ g a": "git::Add",
+			"\\ g c": "git::Commit",
+			"\\ g p": "git::Pull",
+			"\\ g s": "git::ToggleStaged",
+			"\\ n g": "git::Diff"
+		},
+		"context": "Workspace"
+	},
+	{
+		"bindings": {
+			";": "command_palette::Toggle"
+		},
+		"context": "Workspace && !Editor"
+	}
 ]
