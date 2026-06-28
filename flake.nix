@@ -26,31 +26,25 @@
       forAllSystems = nixpkgs.lib.genAttrs systems;
     in
     {
-      checks = forAllSystems (
-        system:
-        let
-          pkgs = nixpkgs.legacyPackages.${system};
-        in
-        {
-          pre-commit-check = git-hooks.lib.${system}.run {
-            src = ./.;
-            hooks = {
-              biome = {
-                enable = true;
-                settings = {
-                  write = true;
-                };
+      checks = forAllSystems (system: {
+        pre-commit-check = git-hooks.lib.${system}.run {
+          src = ./.;
+          hooks = {
+            biome = {
+              enable = true;
+              settings = {
+                write = true;
               };
-              markdownlint.enable = true;
-              trim-trailing-whitespace.enable = true;
-              mixed-line-endings.enable = true;
-              end-of-file-fixer.enable = true;
-              nixfmt.enable = true;
-              flake-checker.enable = true;
             };
+            markdownlint.enable = true;
+            trim-trailing-whitespace.enable = true;
+            mixed-line-endings.enable = true;
+            end-of-file-fixer.enable = true;
+            nixfmt.enable = true;
+            flake-checker.enable = true;
           };
-        }
-      );
+        };
+      });
 
       devShells = forAllSystems (system: {
         default =
