@@ -10,13 +10,18 @@
 	},
 	{
 		"bindings": {
-			";": "command_palette::Toggle"
+			";": "command_palette::Toggle",
+			"\"": null,
+			"'": null,
+			"`": null,
+			"m": null
 		},
 		"context": "Editor && vim_mode != insert"
 	},
 	{
 		"bindings": {
 			"\\ c a": "editor::ToggleCodeActions",
+			"\\ c h": "editor::ToggleInlayHints",
 			"\\ f d": "diagnostics::DeployCurrentFile",
 			"\\ f r": "editor::FindAllReferences",
 			"\\ f s": "outline::Toggle",

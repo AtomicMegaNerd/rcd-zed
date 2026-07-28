@@ -3,24 +3,25 @@
 	// ===============================================================================================
 
 	"auto_install_extensions": {
+		"biome": true,
 		"catppuccin": true,
 		"catppuccin-icons": true,
 		"comment": true,
 		"docker-compose": true,
 		"dockerfile": true,
 		"emmet": true,
+		"git-firefly": true,
 		"golangci-lint": true,
 		"html": true,
+		"lua": true,
+		"marksman": true,
 		"nix": true,
-		"tokyo-night": true,
+		"tombi": true,
 		"toml": true,
-		"xml": true,
-		"zed-icons-colored-theme": true,
-		"git_firefly": true,
-		"biome": true
+		"xml": true
 	},
 
-	// LLM's and Agents
+	// LLMs and Agents
 	// ===============================================================================================
 
 	"agent": {
@@ -31,7 +32,8 @@
 	"agent_servers": {
 		"opencode": {
 			"default_config_options": {
-				"model": "opencode-go/qwen3.7-plus"
+				"effort": "high",
+				"model": "opencode-go/qwen3.7-max"
 			},
 			"type": "registry"
 		}
@@ -242,6 +244,16 @@
 			"language_servers": ["biome", "tsgo"],
 			"tab_size": 2
 		},
+		"Lua": {
+			"format_on_save": "on",
+			"formatter": {
+				"language_server": {
+					"name": "stylua"
+				}
+			},
+			"language_servers": ["lua_ls"],
+			"tab_size": 2
+		},
 		"Markdown": {
 			"format_on_save": "on",
 			"soft_wrap": "prefer_line",
@@ -250,10 +262,16 @@
 				"language_server": {
 					"name": "oxfmt"
 				}
-			}
+			},
+			"language_servers": ["marksman", "oxfmt"]
 		},
 		"Nix": {
 			"format_on_save": "on",
+			"formatter": {
+				"language_server": {
+					"name": "nil"
+				}
+			},
 			"language_servers": ["nil"],
 			"tab_size": 2
 		},
@@ -276,7 +294,7 @@
 					}
 				}
 			],
-			"language_servers": ["ruff", "pyright"],
+			"language_servers": ["ruff", "ty"],
 			"wrap_guides": [88]
 		},
 		"Rust": {
@@ -284,6 +302,10 @@
 		},
 		"Shell Script": {
 			"language_servers": ["bashls"],
+			"tab_size": 2
+		},
+		"TOML": {
+			"language_servers": ["tombi"],
 			"tab_size": 2
 		},
 		"TSX": {
@@ -338,8 +360,21 @@
 			"settings": {
 				"analyses": {
 					"appendclipped": true,
+					"nilness": true,
 					"shadow": true,
-					"slicesdelete": true
+					"simplifyslicing": true,
+					"slicesdelete": true,
+					"useany": true,
+					"unusedvariable": true,
+					"unusedwrite": true
+				},
+				"codelenses": {
+					"gc_details": true,
+					"generate": true,
+					"test": true,
+					"tidy": true,
+					"upgrade_dependency": true,
+					"vendor": true
 				},
 				"hints": {
 					"assignVariableTypes": true,
@@ -356,14 +391,30 @@
 				"staticcheck": false
 			}
 		},
-		"pyright": {
+		"lua_ls": {
 			"settings": {
-				"pyright": {
-					"disableOrganizeImports": true
-				},
-				"python": {
-					"analysis": {
-						"ignore": ["*"]
+				"Lua": {
+					"codeLens": { "enable": true },
+					"hint": { "enable": true, "semicolon": "Disable" },
+					"runtime": {
+						"version": "LuaJIT"
+					},
+					"workspace": {
+						"checkThirdParty": false,
+						"library": ["${3rd}/luv/library"]
+					}
+				}
+			}
+		},
+		"nil": {
+			"settings": {
+				"nil": {
+					"formatter": {
+						"command": "nixfmt"
+					},
+					"flake": {
+						"autoArchive": true,
+						"autoEvalInputs": true
 					}
 				}
 			}
