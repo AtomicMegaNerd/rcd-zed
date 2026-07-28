@@ -3,6 +3,8 @@
 	// ===============================================================================================
 
 	"auto_install_extensions": {
+		"catppuccin": true,
+		"catppuccin-icons": true,
 		"comment": true,
 		"docker-compose": true,
 		"dockerfile": true,
@@ -50,8 +52,8 @@
 	// Theme and icons
 	// ===============================================================================================
 
-	"theme": "Tokyo Night Storm",
-	"icon_theme": "Colored Zed Icons Theme Dark",
+	"theme": "Catppuccin Frappé (sky) - No Italics",
+	"icon_theme": "Catppuccin Frappé",
 
 	// This may not seem like theme related but it is overrriding colors for Tokyonight Storm
 	"global_lsp_settings": {
@@ -80,7 +82,7 @@
 
 	"wrap_guides": [100],
 	"buffer_font_family": "Monaspace Argon Var",
-	"buffer_font_size": 18,
+	"buffer_font_size": 16,
 	"code_lens": "on",
 	"tab_size": 4,
 	"semantic_tokens": "combined",
@@ -169,7 +171,7 @@
 			}
 		},
 		"font_family": "Monaspace Argon Var",
-		"font_size": 18,
+		"font_size": 16,
 		"shell": {
 			"program": "fish"
 		}
